@@ -1,0 +1,1 @@
+@~/.claude/angular.md
