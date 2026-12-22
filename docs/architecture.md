@@ -168,6 +168,14 @@ The `as *` makes all exported classes available in the global namespace. Tailwin
 | `.stat-tile` | One reading: light box with `.stat-tile-title` (small caps), `.stat-tile-value` (large) and `.stat-tile-detail` |
 | `.age-badge` | Pill showing how old a reading is; add `.age-badge--fresh` (green), `--stale` (amber), `--silent` (red) or `--paused` (grey) |
 
+### Source switch
+
+| Class | Description |
+|-------|-------------|
+| `.source-switch` | Segmented control of two or more `.source-switch-option` buttons, such as "Real van / Simulated van" |
+| `.source-switch-option--active` | The chosen option (blue) |
+| `.simulated-banner` | Amber notice across the page: the data shown is simulated |
+
 ### Messaging
 
 | Class | Description |
