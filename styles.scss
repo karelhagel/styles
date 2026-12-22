@@ -1449,3 +1449,107 @@ thead .fr-label-col            { background: #f5f5f5; }
 .fr-empty {
   color: #bbb;
 }
+
+/* ------------------------------------------------------------------ */
+/* Page layout for remotes: lines a page up with the shell's top menu  */
+/* (Tailwind "max-w-7xl mx-auto py-6 sm:px-6 lg:px-8").                */
+/* ------------------------------------------------------------------ */
+.app-page {
+  box-sizing: border-box;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+@media (min-width: 640px) {
+  .app-page {
+    padding: 24px 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-page {
+    padding: 24px 32px;
+  }
+}
+
+.app-page > .panel-border {
+  width: 100%;
+  margin: 0;
+}
+
+/* ------------------------------------------------------------------ */
+/* Stat tiles: one reading each, in a responsive grid                  */
+/* ------------------------------------------------------------------ */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.stat-tile {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f7fafc;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.stat-tile-title {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #718096;
+}
+
+.stat-tile-value {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.stat-tile-detail {
+  font-size: 13px;
+  color: #4a5568;
+}
+
+/* ------------------------------------------------------------------ */
+/* Age badges: how old a reading is                                    */
+/* fresh = green, stale = amber, silent = red, paused = grey           */
+/* ------------------------------------------------------------------ */
+.age-badge {
+  align-self: flex-start;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  background: #edf2f7;
+  color: #4a5568;
+}
+
+.age-badge--fresh {
+  background: #e3f3e3;
+  color: #2f6b2f;
+}
+
+.age-badge--stale {
+  background: #fdf0d5;
+  color: #8a5300;
+}
+
+.age-badge--silent {
+  background: #fbe2e1;
+  color: #a1221e;
+}
+
+.age-badge--paused {
+  background: #edf2f7;
+  color: #4a5568;
+}
