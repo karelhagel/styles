@@ -5,7 +5,7 @@
 `@karelhagel/styles` is a **shared SCSS design system** published as a GitHub-hosted npm package. It provides a single SCSS file containing reusable utility classes and component-level CSS used consistently across all Angular frontends in the platform. It has no build step — raw SCSS is installed and compiled by each consuming project.
 
 - **Package name:** `@karelhagel/styles`
-- **Version:** 1.0.7 (as of last release)
+- **Version:** 1.0.9 (as of last release)
 - **Language:** SCSS
 - **Distribution:** GitHub-hosted npm (installed via git URL)
 - **License:** MIT
@@ -90,6 +90,7 @@ The `as *` makes all exported classes available in the global namespace. Tailwin
 | `.root-container` | Max-width 1200px centred container |
 | `.panel-border` | Card/panel with border and padding |
 | `.panel-panel` | Responsive panel wrapper |
+| `.app-page` | A remote's page: at most 1280px, centred, 24/32px padding, so it lines up with the shell's menu. A `.panel-border` inside fills it |
 
 ### Forms
 
@@ -159,6 +160,14 @@ The `as *` makes all exported classes available in the global namespace. Tailwin
 | `.pagination button.active` | Current page highlight |
 | `.pagination button:disabled` | Disabled state |
 
+### Status tiles
+
+| Class | Description |
+|-------|-------------|
+| `.stat-grid` | Responsive grid of tiles, at least 220px wide each |
+| `.stat-tile` | One reading: light box with `.stat-tile-title` (small caps), `.stat-tile-value` (large) and `.stat-tile-detail` |
+| `.age-badge` | Pill showing how old a reading is; add `.age-badge--fresh` (green), `--stale` (amber), `--silent` (red) or `--paused` (grey) |
+
 ### Messaging
 
 | Class | Description |
@@ -188,6 +197,7 @@ There are **no SCSS variables or CSS custom properties** defined. All values are
 | Primary blue | `#0b5fff`, `#4299e1`, `#3182ce` |
 | Error/danger | `#d9534f`, `#e53e3e` |
 | Success | `#5cb85c` |
+| Age badges | green `#e3f3e3`/`#2f6b2f`, amber `#fdf0d5`/`#8a5300`, red `#fbe2e1`/`#a1221e`, grey `#edf2f7`/`#4a5568` (background/text) |
 | Neutral text | `#222`, `#333`, `#666` |
 | Border colour | `#e2e8f0`, `#cbd5e0` |
 | Font family | `Helvetica, Arial, sans-serif` |
