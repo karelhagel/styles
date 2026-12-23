@@ -168,6 +168,18 @@ The `as *` makes all exported classes available in the global namespace. Tailwin
 | `.stat-tile` | One reading: light box with `.stat-tile-title` (small caps), `.stat-tile-value` (large) and `.stat-tile-detail` |
 | `.age-badge` | Pill showing how old a reading is; add `.age-badge--fresh` (green), `--stale` (amber), `--silent` (red) or `--paused` (grey) |
 
+### Control panel
+
+| Class | Description |
+|-------|-------------|
+| `.status-lines` | A few short status lines (`<p>`) under a title, without the usual message margins |
+| `.toolbar` | Row of selects and buttons that wraps; buttons lose their top margin |
+| `.control-grid` | Responsive grid of control cards, at least 240px wide each; each card keeps its own height |
+| `.control-card` | Card of controls, styled like `.stat-tile`; its labels sit left, its inputs and selects fill the card |
+| `.control-check` | A checkbox and its label on one line |
+| `.control-note` | Small grey line inside a card; add `.control-note--alert` for red |
+| `.button-row` | Smaller buttons that wrap inside a card |
+
 ### Source switch
 
 | Class | Description |
