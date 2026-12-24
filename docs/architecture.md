@@ -5,7 +5,7 @@
 `@karelhagel/styles` is a **shared SCSS design system** published as a GitHub-hosted npm package. It provides a single SCSS file containing reusable utility classes and component-level CSS used consistently across all Angular frontends in the platform. It has no build step — raw SCSS is installed and compiled by each consuming project.
 
 - **Package name:** `@karelhagel/styles`
-- **Version:** 1.0.9 (as of last release)
+- **Version:** 1.0.12 (as of last release)
 - **Language:** SCSS
 - **Distribution:** GitHub-hosted npm (installed via git URL)
 - **License:** MIT
