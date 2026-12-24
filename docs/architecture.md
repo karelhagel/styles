@@ -5,7 +5,7 @@
 `@karelhagel/styles` is a **shared SCSS design system** published as a GitHub-hosted npm package. It provides a single SCSS file containing reusable utility classes and component-level CSS used consistently across all Angular frontends in the platform. It has no build step — raw SCSS is installed and compiled by each consuming project.
 
 - **Package name:** `@karelhagel/styles`
-- **Version:** 1.0.9 (as of last release)
+- **Version:** 1.0.12 (as of last release)
 - **Language:** SCSS
 - **Distribution:** GitHub-hosted npm (installed via git URL)
 - **License:** MIT
@@ -187,6 +187,17 @@ The `as *` makes all exported classes available in the global namespace. Tailwin
 | `.source-switch` | Segmented control of two or more `.source-switch-option` buttons, such as "Real van / Simulated van" |
 | `.source-switch-option--active` | The chosen option (blue) |
 | `.simulated-banner` | Amber notice across the page: the data shown is simulated |
+
+### Maps
+
+Leaflet 1.9.4's own `leaflet.css` is included as published (BSD 2-Clause notice kept), so a map in a Module Federation remote is styled inside the shell. Left out: the IE-only VML rules and the three rules that point at Leaflet's images (the layers control and the default marker icon), so no consumer has to serve those files. Maps here draw only SVG shapes.
+
+| Class | Description |
+|-------|-------------|
+| `.travel-map` | The map's box: full width, 480 px high |
+| `.travel-track` | A track drawn as a Leaflet polyline (`className` option): blue line |
+| `.travel-stop` | A stop drawn as a Leaflet circle marker: white with an orange ring |
+| `.travel-here` | The latest position: solid blue with a white ring |
 
 ### Messaging
 
